@@ -20,3 +20,5 @@ public:
 
     }
 };
+
+//  Just Apply Kadane Algo to get the maximum subarray sum.
